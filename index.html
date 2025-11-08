@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 기분은 어떠신가요?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="smile-emoji">😊</div>
+        <h1 class="question">오늘 기분은 어떠신가요?</h1>
+        <div class="cards">
+            <div class="card" data-feeling="답답">답답</div>
+            <div class="card" data-feeling="외로움">외로움</div>
+            <div class="card" data-feeling="지침">지침</div>
+        </div>
+    </div>
+
+    <!-- 모달 -->
+    <div class="modal" id="resultModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <img class="modal-image" id="modalImage" src="" alt="">
+            <p class="modal-description" id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
